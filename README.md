@@ -1,6 +1,6 @@
 <p><a href="https://ahmed-almalki.agmmf45.workers.dev/en/"><img src="assets/banner.svg" width="100%" alt="Ahmed Almalki. An orange dot that could be a ship, a car, a rocket, a planet or a star."></a></p>
 
-I'm a dental student at Jazan University, on the way to oral and maxillofacial surgery. I also take software from idea to working product.
+I'm a dental student at Jazan University, and I love technology. I take software from idea to working product.
 
 The first lesson I had at school was a question. The teacher put a dot on the board and asked me what it was. I said: a dot. He smiled and said: no, it could be a ship, a car, a rocket.
 
@@ -37,7 +37,7 @@ The first lesson I had at school was a question. The teacher put a dot on the bo
 <summary><b>بالعربي</b></summary>
 <div dir="rtl">
 
-<p>طالب طب أسنان في جامعة جازان، وطريقي لجراحة الوجه والفكين. وأطوّر برامج ومنصات من الفكرة إلى التنفيذ.</p>
+<p>طالب طب أسنان في جامعة جازان، وأحب التقنية. أطوّر برامج ومنصات من الفكرة إلى التنفيذ.</p>
 
 <p>أول درس أخذته في المدرسة كان سؤال. حط المدرس نقطة على السبورة وسألني: هذه إيش؟ قلت: نقطة. ابتسم وقال: لا، هذه ممكن تكون سفينة، سيارة، صاروخ.</p>
 
